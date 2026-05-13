@@ -14,6 +14,11 @@ public class MainRefTypes {
         else
             System.out.println("not equals ==");
 
+        if (str.equals(str1) == true)
+        System.out.println("str.equals(str1)");
+        if (str.equalsIgnoreCase(str1))
+            System.out.println("str.equalsIgnoreCase(str1)");
+
     }
 
 }
